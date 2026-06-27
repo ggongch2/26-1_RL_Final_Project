@@ -124,8 +124,7 @@ source/gr/gr/tasks/direct/gr/   # 환경: gr_env.py, gr_env_cfg.py, gr_env_cfg_p
 source/gr/gr/asset/             # shadow_hand.py + usd
 scripts/rl_games/               # train.py, play.py
 scripts/run_unified_seq321.sh   # 전체 재현 (seq3 → seq1 → seq2)
-data/HOCAP/                     # 시연 .pt 궤적 + 물체 .usd
-docs/                           # 데모 gif
+videos/                           # 데모 gif
 ```
 
 ## 한계
